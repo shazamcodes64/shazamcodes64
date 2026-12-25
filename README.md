@@ -155,7 +155,7 @@ class ShazurRahman:
 
 ### `[ RENDER ]` — Computer Vision HUD
 
-<img src="assets/cv-hud.svg" width="100%"/>
+<img src="assets/cv-hud.svg" width="100%" alt="My GitHub activity in the last year"/>
 
 <br/>
 
