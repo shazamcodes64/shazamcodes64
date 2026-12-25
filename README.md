@@ -153,9 +153,9 @@ class ShazurRahman:
 
 <br/>
 
-### `[ RENDER ]` — Computer Vision HUD
+### `[ RENDER ]` — A year of commits
 
-<img src="assets/cv-hud.svg" width="100%" alt="My GitHub activity in the last year"/>
+<img src="assets/year.svg" width="100%" alt="My GitHub activity in the last year"/>
 
 <br/>
 
