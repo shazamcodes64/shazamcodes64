@@ -167,9 +167,9 @@ class ShazurRahman:
 
 <div align="center">
 
-> *"Compatibility means deliberately repeating other people's mistakes."*
+> *"Talk is cheap. Show me the code."*
 >
-> — David Wheeler (computer scientist)
+> — Linus Torvalds (creator of Linux)
 
 </div>
 
