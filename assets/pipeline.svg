@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="150" viewBox="0 0 1000 150" role="img" aria-label="Pipeline: init, process, transmit">
+<defs><filter id="glow" x="-30%" y="-60%" width="160%" height="220%"><feGaussianBlur stdDeviation="2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<rect width="1000" height="150" rx="6" fill="#050e07"/>
+<g stroke="#00ff46" stroke-width="1.5" fill="none" opacity=".7"><path d="M14 30V14H30M970 14H986V30M986 120V136H970M30 136H14V120"/></g>
+<g font-family="Courier New,Courier,monospace">
+<text x="40" y="32" font-size="13" fill="#18963a" letter-spacing="2">PIPELINE</text>
+<text x="960" y="32" font-size="13" fill="#18963a" letter-spacing="2" text-anchor="end">STATUS: RUNNING</text>
+<rect x="60" y="50" width="240" height="70" rx="4" fill="#0a1a0c" stroke="#00ff46" stroke-width="1.2"><animate attributeName="fill" values="#0a1a0c;#0a1a0c;#0f4a1f;#0a1a0c;#0a1a0c" keyTimes="0;0.01;0.12;0.30;1" dur="4.5s" repeatCount="indefinite"/></rect>
+<text x="180" y="84" font-size="24" font-weight="bold" fill="#00ff46" text-anchor="middle" letter-spacing="3" filter="url(#glow)">INIT</text>
+<text x="180" y="106" font-size="14" fill="#2fbf57" text-anchor="middle">who I am</text>
+<path d="M306 85H368M360 78L370 85L360 92" stroke="#00ff46" stroke-width="1.5" fill="none" opacity=".6"/>
+<circle cx="306" cy="85" r="3.5" fill="#00ff46" filter="url(#glow)"><animate attributeName="cx" from="306" to="368" dur="1.5s" repeatCount="indefinite"/></circle>
+<rect x="380" y="50" width="240" height="70" rx="4" fill="#0a1a0c" stroke="#00ff46" stroke-width="1.2"><animate attributeName="fill" values="#0a1a0c;#0a1a0c;#0f4a1f;#0a1a0c;#0a1a0c" keyTimes="0;0.34;0.45;0.63;1" dur="4.5s" repeatCount="indefinite"/></rect>
+<text x="500" y="84" font-size="24" font-weight="bold" fill="#00ff46" text-anchor="middle" letter-spacing="3" filter="url(#glow)">PROCESS</text>
+<text x="500" y="106" font-size="14" fill="#2fbf57" text-anchor="middle">what I build</text>
+<path d="M626 85H688M680 78L690 85L680 92" stroke="#00ff46" stroke-width="1.5" fill="none" opacity=".6"/>
+<circle cx="626" cy="85" r="3.5" fill="#00ff46" filter="url(#glow)"><animate attributeName="cx" from="626" to="688" dur="1.5s" repeatCount="indefinite"/></circle>
+<rect x="700" y="50" width="240" height="70" rx="4" fill="#0a1a0c" stroke="#00ff46" stroke-width="1.2"><animate attributeName="fill" values="#0a1a0c;#0a1a0c;#0f4a1f;#0a1a0c;#0a1a0c" keyTimes="0;0.67;0.78;0.96;1" dur="4.5s" repeatCount="indefinite"/></rect>
+<text x="820" y="84" font-size="24" font-weight="bold" fill="#00ff46" text-anchor="middle" letter-spacing="3" filter="url(#glow)">TRANSMIT</text>
+<text x="820" y="106" font-size="14" fill="#2fbf57" text-anchor="middle">get in touch</text>
+</g></svg>

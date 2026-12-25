@@ -21,7 +21,7 @@
 
 <br/>
 
-<div align="center"><sub>PIPELINE &nbsp;›&nbsp; INIT → PROCESS → TRANSMIT</sub></div>
+<img src="assets/pipeline.svg" width="100%" alt="Pipeline: init, process, transmit"/>
 
 <br/>
 
