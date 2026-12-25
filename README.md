@@ -191,6 +191,6 @@ class ShazurRahman:
 
 ⭐ &nbsp; *If a project caught your eye, a star goes a long way.*
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050e07,50:0a2010,100:050e07&height=100&section=footer" width="100%"/>
+<img src="assets/wave.svg" width="100%" alt=""/>
 
 </div>

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 120" width="1000" height="120"><style>.w0{animation:m500 11s linear infinite }.w1{animation:m1000 17s linear infinite reverse}.w2{animation:m500 8s linear infinite }@keyframes m500{to{transform:translateX(-500px)}}@keyframes m1000{to{transform:translateX(-1000px)}}@media (prefers-reduced-motion:reduce){path{animation:none}}</style>
+<path class="w0" d="M0 46C91.1 27.4 158.9 27.4 250 46C341.1 64.6 408.9 64.6 500 46C591.0 27.4 659.0 27.4 750 46C841.0 64.6 909.0 64.6 1000 46C1091.0 27.4 1159.0 27.4 1250 46C1341.0 64.6 1409.0 64.6 1500 46V120H0Z" fill="#14602c" opacity="0.55"/>
+<path class="w1" d="M0 62C182.1 40.7 317.9 40.7 500 62C682.1 83.3 817.9 83.3 1000 62C1182.1 40.7 1317.9 40.7 1500 62C1682.1 83.3 1817.9 83.3 2000 62V120H0Z" fill="#1f9a45" opacity="0.45"/>
+<path class="w2" d="M0 84C91.1 70.7 158.9 70.7 250 84C341.1 97.3 408.9 97.3 500 84C591.0 70.7 659.0 70.7 750 84C841.0 97.3 909.0 97.3 1000 84C1091.0 70.7 1159.0 70.7 1250 84C1341.0 97.3 1409.0 97.3 1500 84V120H0Z" fill="#0f3d1d" opacity="1"/>
+</svg>
